@@ -1,0 +1,45 @@
+panel,group,item,file,figure,diff,tolerance,agrees
+7A,IUGR,Q1,57.87,57.79,+0.08,±0.3,yes
+7A,IUGR,median,64.39,64.39,+0.01,±0.3,yes
+7A,IUGR,Q3,70.21,70.26,-0.04,±0.3,yes
+7A,IUGR,lower whisker,46.58,46.58,+0.00,±0.3,yes
+7A,IUGR,upper whisker,81.49,81.42,+0.07,±0.3,yes
+7A,IUGR,outliers,89.63,89.55,+0.08,±0.3,yes
+7A,AGA,Q1,39.76,39.62,+0.14,±0.3,yes
+7A,AGA,median,44.11,44.21,-0.10,±0.3,yes
+7A,AGA,Q3,49.07,49.16,-0.09,±0.3,yes
+7A,AGA,lower whisker,27.31,27.33,-0.02,±0.3,yes
+7A,AGA,upper whisker,61.60,61.54,+0.07,±0.3,yes
+7A,AGA,outliers,25.23 63.17,25.21 63.07,+0.02 +0.09,±0.3,yes
+7B,IUGR,Q1,65.13,64.98,+0.16,±0.3,yes
+7B,IUGR,median,69.65,69.60,+0.05,±0.3,yes
+7B,IUGR,Q3,75.78,75.82,-0.03,±0.3,yes
+7B,IUGR,lower whisker,53.41,53.33,+0.08,±0.3,yes
+7B,IUGR,upper whisker,90.59,90.52,+0.06,±0.3,yes
+7B,IUGR,outliers,48.42 48.79,48.55 (one marker; spans 47.74-49.35),,±0.3,yes
+7B,AGA,Q1,44.32,44.17,+0.15,±0.3,yes
+7B,AGA,median,50.58,50.52,+0.06,±0.3,yes
+7B,AGA,Q3,54.90,54.97,-0.07,±0.3,yes
+7B,AGA,lower whisker,33.34,33.32,+0.02,±0.3,yes
+7B,AGA,upper whisker,70.48,70.44,+0.04,±0.3,yes
+7B,AGA,outliers,71.06,71.16,-0.10,±0.3,yes
+7C,IUGR,file points on a plotted marker,100,97,,3 px,yes
+7C,IUGR,file points under the regression line,100,3,,,
+7C,IUGR,file points with no marker,100,0,,,yes
+7C,IUGR,plotted markers with no file point,,0,,12 px,yes
+7C,AGA,file points on a plotted marker,100,100,,3 px,yes
+7C,AGA,file points under the regression line,100,0,,,
+7C,AGA,file points with no marker,100,0,,,yes
+7C,AGA,plotted markers with no file point,,0,,12 px,yes
+7C,both,regression line at 30%,1.195,1.195,+0.000,±0.02,yes
+7C,both,regression line at 90%,0.402,0.403,-0.001,±0.02,yes
+7D,IUGR,file points on a plotted marker,100,96,,3 px,yes
+7D,IUGR,file points under the regression line,100,4,,,
+7D,IUGR,file points with no marker,100,0,,,yes
+7D,IUGR,plotted markers with no file point,,0,,12 px,yes
+7D,AGA,file points on a plotted marker,100,100,,3 px,yes
+7D,AGA,file points under the regression line,100,0,,,
+7D,AGA,file points with no marker,100,0,,,yes
+7D,AGA,plotted markers with no file point,,0,,12 px,yes
+7D,both,regression line at 40%,1.126,1.124,+0.002,±0.02,yes
+7D,both,regression line at 90%,0.479,0.478,+0.002,±0.02,yes
