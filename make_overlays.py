@@ -336,8 +336,8 @@ def main(draw_ticks=False):
     ]
     ax.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.5, -0.0), fontsize=5, frameon=False, ncol=1)
     ax.set_title(f"Fig. 7: {n_pts} of {n_tot} plotted points equal a Supplementary Table 2 value "
-                 f"(±{SCATTER_TOL_PX} px, ±0.17 % / ±0.014);\n{n_box} of {n_boxall} box-plot elements in A, B "
-                 f"agree within ±{BOX_TOL} % (largest difference {box_max:.2f} %)", fontsize=6.5)
+                 f"(±{SCATTER_TOL_PX} px, ±0.17 percentage points / ±0.014);\n{n_box} of {n_boxall} box-plot elements in A, B "
+                 f"agree within ±{BOX_TOL} percentage points (largest {box_max:.2f})", fontsize=6.5)
     fig.subplots_adjust(left=0.005, right=0.995, top=0.9, bottom=0.12, wspace=0.02)
     out = HERE / "overlays" / ("figure_7_ticks.png" if draw_ticks else "figure_7_overlay.png")
     out.parent.mkdir(exist_ok=True)
@@ -348,7 +348,7 @@ def main(draw_ticks=False):
     for (pan, grp), (a, b, c, o) in scatter_counts.items():
         print(f"7{pan} {grp}: {a} on a marker, {b} under the regression line, {c} without a marker; "
               f"{o} plotted markers with no file point")
-    print(f"7A/7B: {n_box} of {n_boxall} box-plot elements agree within ±{BOX_TOL} %")
+    print(f"7A/7B: {n_box} of {n_boxall} box-plot elements agree within ±{BOX_TOL} percentage points")
 
 
 if __name__ == "__main__":

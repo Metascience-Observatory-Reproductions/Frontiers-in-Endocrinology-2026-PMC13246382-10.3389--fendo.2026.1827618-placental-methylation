@@ -2,10 +2,10 @@
 
 **Summary**
 
-- All 2,000 numeric cells of the two supplementary Word tables (Supplementary Table 1: 800 cells; Supplementary Table 2: 1,200 cells; 200 placentas, IUGR_1-IUGR_100 and AGA_1-AGA_100) are reproduced by NumPy with `np.random.seed(42)`.
+- All 2,000 numeric cells of the two supplementary Word tables (Supplementary Table 1: 800 cells; Supplementary Table 2: 1,200 cells; 200 placentas, IUGR_1-IUGR_100 and AGA_1-AGA_100; 1,200 distinct values, because Supplementary Table 1 repeats the first four numeric columns of Supplementary Table 2) are reproduced by NumPy with `np.random.seed(42)`.
 - The DeltaCt and methylation columns are eight consecutive blocks of 100 `np.random.normal` draws (draws 0-799) with round parameters, for example `normal(5.5, 0.8)` for IUGR DeltaCt_ADIPOQ and `normal(65, 8)` for IUGR Methylation_ADIPOQ. The Relative_Expression columns are `2^-(ΔCt − mean AGA ΔCt)` computed from the unrounded draws.
 - The paper presents these as placental qRT-PCR and pyrosequencing measurements of 100 IUGR and 100 AGA pregnancies. It does not say any values were simulated or generated.
-- Figure 7 plots these file values: all 400 file points of panels C and D sit on a plotted marker or under the drawn regression line, and the box plots of panels A and B agree with the file within 0.16 %. The paper's Tables 1 and 2 print summary statistics that differ from the file (for example ADIPOQ relative expression 0.38 ± 0.12 in IUGR, against 0.61 ± 0.34 in the file).
+- Figure 7 plots the file's methylation and relative-expression values: all 400 file points of panels C and D sit on a plotted marker or under the drawn regression line, and the box plots of panels A and B agree with the file within 0.16 percentage points of methylation (the two IUGR outliers in 7B share one plotted marker). The paper's Tables 1 and 2 print summary statistics that differ from the file (for example ADIPOQ relative expression 0.38 ± 0.12 in IUGR, against 0.61 ± 0.34 in the file).
 
 ## Paper
 
@@ -160,10 +160,10 @@ Figure 7 is a raster image. Its four panels plot Supplementary Table 2's methyla
 
 | panel | what is plotted | file values | agreement |
 |---|---|---|---|
-| 7A | box plot, Methylation_ADIPOQ by group | 200 | 12 of 12 box elements (quartiles, whisker ends, outliers) within ±0.3 %; largest difference 0.14 % |
-| 7B | box plot, Methylation_LEP by group | 200 | 12 of 12 within ±0.3 %; largest difference 0.16 % |
-| 7C | Relative_Expression_ADIPOQ vs Methylation_ADIPOQ | 200 | 197 on a plotted marker (±3 px ≈ ±0.17 % and ±0.012), 3 under the drawn regression line, 0 without a marker; 0 plotted markers without a file point |
-| 7D | Relative_Expression_LEP vs Methylation_LEP | 200 | 196 on a plotted marker (±3 px ≈ ±0.15 % and ±0.014), 4 under the drawn regression line, 0 without a marker; 0 plotted markers without a file point |
+| 7A | box plot, Methylation_ADIPOQ by group | 200 | 12 of 12 box elements (quartiles, whisker ends, outliers) within ±0.3 percentage points; largest difference 0.14 points |
+| 7B | box plot, Methylation_LEP by group | 200 | 12 of 12 within ±0.3 percentage points (the two IUGR outliers share one marker); largest difference 0.16 points |
+| 7C | Relative_Expression_ADIPOQ vs Methylation_ADIPOQ | 200 | 197 on a plotted marker (±3 px ≈ ±0.17 percentage points and ±0.012), 3 under the drawn regression line, 0 without a marker; 0 plotted markers without a file point |
+| 7D | Relative_Expression_LEP vs Methylation_LEP | 200 | 196 on a plotted marker (±3 px ≈ ±0.15 percentage points and ±0.014), 4 under the drawn regression line, 0 without a marker; 0 plotted markers without a file point |
 
 - **7A, 7B.** The plotted quartiles, medians, whisker ends and outlier markers are those of the file's methylation columns (1.5 × IQR whiskers). In 7B the two IUGR outliers 48.42 and 48.79 are drawn as one overlapping marker.
 - **7C, 7D.** Every file point has a marker and every marker has a file point. The drawn regression line equals the least-squares line of all 200 file points: 1.195 vs 1.195 at 30 % and 0.402 vs 0.403 at 90 % (7C); 1.126 vs 1.124 at 40 % and 0.479 vs 0.478 at 90 % (7D).

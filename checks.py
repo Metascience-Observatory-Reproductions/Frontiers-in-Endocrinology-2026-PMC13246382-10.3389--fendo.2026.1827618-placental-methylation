@@ -116,7 +116,7 @@ for pan in ("7A", "7B"):
     rows = [r for r in fc if r["panel"] == pan]
     diffs = [abs(float(d)) for r in rows for d in r["diff"].split()]
     print(f"   {pan}: {sum(r['agrees'] == 'yes' for r in rows)} of {len(rows)} box-plot elements (quartiles, "
-          f"whisker ends, outliers) agree within ±0.3 %; largest difference {max(diffs):.2f} %")
+          f"whisker ends, outliers) agree within ±0.3 percentage points; largest difference {max(diffs):.2f} points")
 
 print("11. Printed precision.")
 lens = {len(v) for c in h2[2:] for v in text[c]}
