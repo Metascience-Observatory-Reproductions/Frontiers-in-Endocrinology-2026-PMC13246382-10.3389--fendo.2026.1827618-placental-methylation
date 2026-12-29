@@ -26,6 +26,10 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib.lines import Line2D  # noqa: E402
 
+import fetch_sources
+
+fetch_sources.fetch()   # downloads what this script reads into sources/, if it is not there
+
 HERE = Path(__file__).resolve().parent
 PDF = HERE / "sources" / "10.3389--fendo.2026.1827618.pdf"
 PAGE, XREF = 7, 314  # 0-based page 8; the Figure 7 image object

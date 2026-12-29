@@ -275,6 +275,7 @@ cover the rest of the reproduction.
 | `compare.csv` | published, generated and diff for all 2,000 cells |
 | `checks.py` | supporting observations 1-11 |
 | `make_overlays.py` | reads Figure 7 from the article PDF, writes `figure_comparison.csv` and the overlay |
+| `fetch_sources.py` | downloads the published PDF that the figure scripts read into `sources/` (public PMC Open Access copy, SHA-256 checked); the scripts call it themselves |
 | `figure_comparison.csv` | Figure 7 against the file, element by element |
 | `overlays/figure_7_overlay.png` | Figure 7 as published and with the file's values drawn on top |
 | `requirements.txt` | Python packages |
@@ -286,7 +287,7 @@ cover the rest of the reproduction.
 pip install -r requirements.txt
 python replay.py
 python checks.py
-python make_overlays.py   # needs sources/10.3389--fendo.2026.1827618.pdf
+python make_overlays.py   # first downloads what it reads into sources/ (fetch_sources.py)
 cd rngdetect_replay_kit && python replay.py
 ```
 
